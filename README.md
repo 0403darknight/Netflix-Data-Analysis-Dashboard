@@ -1,92 +1,86 @@
-# 📊 Netflix Data Analysis -- Power BI Project
+# 🎬 Netflix Data Analysis | Power BI Dashboard
 
-## 📁 Project Overview
+An interactive Power BI dashboard that explores Netflix's content library to uncover insights into movies, TV shows, genres, maturity ratings, release-year trends, and geographical distribution.
 
-This project focuses on analyzing a Netflix dataset to uncover insights
-about available movies and TV shows, content distribution, ratings,
-genres, and production trends using **Power BI**.
+## 📊 Dashboard Preview
 
-## 🎯 Objectives
+![Netflix Data Analysis Power BI Dashboard](assets/netflix_dashboard.png)
 
--   Analyze Movies vs TV Shows distribution
--   Identify top genres and content categories
--   Study ratings & maturity levels
--   Discover content production trends by year and country
--   Build interactive and visual dashboards for storytelling
+*Netflix content analytics dashboard built with Power BI, featuring interactive filters and visualizations.*
 
-## 🧰 Tools & Technologies
+## 🎯 Project Overview
 
--   **Power BI Desktop**
--   **Power Query**
--   **DAX (Data Analysis Expressions)**
--   Netflix Dataset (CSV)
+This project transforms Netflix titles data into an interactive dashboard that makes content trends easier to explore and understand. It combines data cleaning, analysis, and visualization to examine how Netflix's library is distributed across content types, genres, release years, and audience maturity ratings.
 
-## 📂 Project Structure
+## 🔍 Key Insights & Visualizations
 
-    Netflix_Data_Analysis/
-    ├── Netflix_Data_Analysis.pbix
-    ├── dataset/
-    │   ├── netflix_titles.csv
-    └── README.md
+- **Content Overview:** Displays the total number of titles, genres, movies, and TV shows.
+- **Genre Analysis:** Identifies leading genres and compares movie and TV show categories.
+- **Movies vs. TV Shows:** Visualizes the distribution of movies and shows in the dataset.
+- **Release-Year Trends:** Tracks changes in content releases over time.
+- **Geographical Distribution:** Maps content across countries and regions.
+- **Maturity Ratings:** Compares content classifications such as TV-MA, TV-14, TV-PG, and PG-13.
 
-## 📈 Key Dashboards & Insights
+### 📌 Dashboard Highlights
 
-### 1. Content Overview
+| Metric | Dashboard Value |
+|---|---:|
+| Total Titles | 8,809 |
+| Movies | 6,131 |
+| TV Shows | 2,676 |
+| Genres | 515 |
 
--   Total titles
--   Movies vs TV Shows
--   Popular maturity ratings
+*Values are based on the dashboard displayed above. Totals may vary slightly due to missing or unclassified records.*
 
-### 2. Genre Analysis
+## 🛠️ Tools & Technologies
 
--   Top genres by count
--   Genre distribution by content type
+- **Power BI Desktop** — Dashboard development and data visualization
+- **Power Query** — Data cleaning and transformation
+- **DAX** — Measures and calculated metrics
+- **CSV** — Source dataset
 
-### 3. Release Year Trends
+## 🧹 Data Preparation
 
--   Content growth over time
--   Year-wise release patterns
+The project includes data preparation steps such as:
 
-### 4. Country Insights
+- Handling missing and inconsistent values
+- Removing duplicate records where appropriate
+- Standardizing data types and date fields
+- Transforming genre, country, and content-type fields for analysis
+- Creating calculated metrics for dashboard reporting
 
--   Country-wise production distribution
--   Heatmap and rankings
+## 📁 Project Structure
 
-### 5. Directors & Cast
+```text
+Netflix_Data_Analysis/
+├── Netflix_Data_Analysis.pbix
+├── dataset/
+│   └── netflix_titles.csv
+├── assets/
+│   └── netflix_dashboard.png
+└── README.md
+```
 
--   Top recurring directors
--   Actor appearances (if applicable)
+## 🚀 How to Explore the Project
 
-## 🔧 Data Cleaning Steps
+1. Clone or download this repository.
+2. Open `Netflix_Data_Analysis.pbix` using Power BI Desktop.
+3. If prompted, update the dataset path to the local `dataset/netflix_titles.csv` file.
+4. Refresh the data if necessary.
+5. Use the dashboard filters and visualizations to explore content trends.
 
--   Handling missing data
--   Standardizing date formats
--   Splitting genre/cast/country fields
--   Removing duplicates
--   Creating calculated columns (e.g., decade, content type flags)
+## 💡 Skills Demonstrated
 
-## 📐 DAX Measures (Examples)
+**Data Analysis · Data Cleaning · Power Query · DAX · Power BI · KPI Reporting · Data Visualization · Dashboard Design · Data Storytelling**
 
--   Total Titles
--   Movie Count / Show Count
--   Yearly Additions
--   Top Genre Metrics
+## 🔮 Future Enhancements
 
-## 🚀 How to Use
-
-1.  Download `.pbix` file\
-2.  Open in Power BI Desktop\
-3.  Refresh data if needed\
-4.  Explore interactive dashboards
-
-## 📝 Future Enhancements
-
--   Viewer engagement analytics
--   Sentiment analysis on descriptions
--   Predictive modeling for trends
--   Live API integration
+- Analyze content additions by year and country.
+- Explore genre combinations and rating distributions in greater detail.
+- Incorporate streaming engagement data if a suitable dataset becomes available.
+- Extend the analysis with predictive modeling and text analysis of titles and descriptions.
 
 ## 👤 Author
 
-**Dhiksha C G**\
-Aspiring Data Analyst | Power BI Developer | ML Enthusiast
+**Dhiksha C G**  
+Computer Science (Data Science) Graduate | Data Analytics | SQL | Python | Power BI | Machine Learning
